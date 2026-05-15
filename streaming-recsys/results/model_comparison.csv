@@ -1,0 +1,5 @@
+Model,RMSE,MAE,Precision@10,Recall@10
+CF (SVD),0.9228,0.7318,0.0500,0.0264
+MF (SVD++),0.9159,0.7248,0.4059,0.9919
+Content-Based,N/A,N/A,0.0032,0.0018
+Hybrid,N/A,N/A,0.0104,0.0053

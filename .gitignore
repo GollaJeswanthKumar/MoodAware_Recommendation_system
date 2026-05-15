@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+
+streaming-recsys/results/*.pkl
+streaming-recsys/data/raw/
+streaming-recsys/data/processed/

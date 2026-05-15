@@ -1,0 +1,12 @@
+analysis,finding,value,implication
+Popularity Bias,Interaction concentration in top 20% popular items,20.08%,High interaction concentration can cause popularity feedback loops.
+Popularity Bias,CF recommendation share for popular items,60.72%,Popular items may crowd out niche discovery in recommendation lists.
+Genre Bias,Top overrepresented genres in vote_average >= 8 items,"Drama, Sci-Fi & Fantasy, Action & Adventure, Animation, Award Winning",Highly rated subsets may favor certain genres more than the full catalog.
+Genre Bias,Top underrepresented genres in vote_average >= 8 items,"Horror, Thriller, Science Fiction, Action, Romance",Some genres may receive weaker exposure if ranking leans heavily on rating.
+Content Type Bias,Highest average vote_average content type,tv,A content type with higher average ratings can be favored by ranking models.
+Content Type Bias,Dominant content type in CF recommendations,anime (60.82%),Recommendation output may under-serve other content types.
+Language Bias,English vs non-English catalog share,"English 44.52%, Non-English 55.48%",Language imbalance can reduce visibility for non-English content.
+Language Bias,Average rating gap between English and non-English content,-0.5057,Rating differences by language can create uneven recommendation quality.
+Mood Coverage Gap,Mood coverage table,"[{""mood_tag"":""Thoughtful"",""total_items_available"":37,""average_vote_count"":23094.6216216216,""average_vote_average"":7.3296486486},{""mood_tag"":""Escapist"",""total_items_available"":198,""average_vote_count"":87801.4747474747,""average_vote_average"":7.2310757576},{""mood_tag"":""Mixed"",""total_items_available"":315,""average_vote_count"":33736.3396825397,""average_vote_average"":7.2292253968},{""mood_tag"":""Emotional"",""total_items_available"":1344,""average_vote_count"":71237.1547619048,""average_vote_average"":7.3868511905},{""mood_tag"":""Light"",""total_items_available"":2569,""average_vote_count"":33156.1023744648,""average_vote_average"":7.2663487738},{""mood_tag"":""Intense"",""total_items_available"":3718,""average_vote_count"":63994.5053792362,""average_vote_average"":6.8288515331}]",Mood groups with low item count and low vote_count have weaker representation.
+Mood Coverage Gap,Most underserved mood,Thoughtful,Recommendation lists may need explicit mood quotas or balancing.
+Cold Start Gap,CF Precision@10 for cold vs warm users,"Cold N/A, Warm 0.0812",Sparse user histories weaken collaborative filtering; fallback logic is needed.

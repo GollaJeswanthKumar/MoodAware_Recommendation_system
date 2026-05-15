@@ -1,0 +1,5 @@
+model,rmse,mae
+CF (SVD),0.9228,0.7318
+MF (SVD++),0.9159,0.7248
+Content-Based,N/A,N/A
+Hybrid,N/A,N/A
